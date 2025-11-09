@@ -1,0 +1,35 @@
+
+# Go to homepage
+* Navigate to "https://www.enuygun.com"
+* Verify page is opened
+* Accept cookies if present
+
+# Select the outbound direction <originCity> and the return direction <destinationCity>
+* Search for a round-trip flight between <originCity> and <destinationCity>
+
+# Flight selection from <originCity> to <destinationCity>
+* Search for a one-way flight between <originCity> and <destinationCity>
+
+# Select departure date to <departureDate>
+* Set departure date to <departureDate>
+
+# Select return date to <returnDate>
+* Set return date to <returnDate>
+
+# Search flights
+* Click search flights button
+* Verify flight list is properly displayed
+
+# List flights with departure time between <startTime> and <endTime>
+* Apply departure time filter from <startTime> to <endTime>
+
+# Check that all flights are on the <originCity> to <destinationCity> route and departure times are between <startTime> to <endTime>
+* Verify all displayed flights have departure times between <startTime> and <endTime>
+* Verify search results match route from <originCity> to <destinationCity>
+
+# Select Turkish Airlines
+* Filter flights by airline
+* Verify all flights belong to Turkish Airlines
+
+# Sort prices from lowest to highest
+* Verify prices are sorted from lowest to highest

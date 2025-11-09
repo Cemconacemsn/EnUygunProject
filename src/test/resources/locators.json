@@ -1,0 +1,257 @@
+{
+  "cookies": {
+    "acceptButton": [
+      "//button[@id='onetrust-accept-btn-handler']"
+    ]
+  },
+  "flightSearch": {
+    "originInput": [
+      "//input[@data-testid='endesign-flight-origin-autosuggestion-input']"
+    ],
+    "destinationInput": [
+      "//input[@data-testid='endesign-flight-destination-autosuggestion-input']"
+    ],
+    "departureDateInput": [
+      "//input[@data-testid='enuygun-homepage-flight-departureDate-datepicker-input']"
+    ],
+    "returnDateInput": [
+      "//input[@data-testid='enuygun-homepage-flight-returnDate-datepicker-input']"
+    ],
+    "searchButton": [
+      "//button[@data-testid='enuygun-homepage-flight-submitButton']"
+    ],
+    "roundTripToggle": [
+      "//label[@aria-describedby='Gidiş-dönüş']"
+    ],
+    "oneWayToggle": [
+      "//div[@data-testid='search-one-way-text']"
+    ],
+    "cityOption": [
+      "//li[@data-testid='endesign-flight-origin-autosuggestion-option-item-0']"
+    ],
+    "flightList": [
+      "//div[@class='flight-list-body']"
+    ],
+    "departureTimeFilter": [
+      "//div[@class='ctx-filter-departure-return-time card-header']"
+    ],
+    "originAutosuggestionOptions": [
+      "//ul[@data-testid='endesign-flight-origin-autosuggestion-options']"
+    ],
+    "destinationAutosuggestionOptions": [
+      "//ul[@data-testid='endesign-flight-destination-autosuggestion-options']"
+    ],
+    "firstAutosuggestionOption": [
+      ".//li[1]"
+    ],
+    "allAutosuggestionOptions": [
+      ".//li"
+    ],
+    "departureCalendarContainer": [
+      "//div[@data-testid='enuygun-homepage-flight-departureDate']"
+    ],
+    "returnCalendarContainer": [
+      "//div[@data-testid='enuygun-homepage-flight-returnDate']"
+    ],
+    "departureCalendarForwardButton": [
+      "//button[@data-testid='enuygun-homepage-flight-departureDate-month-forward-button']"
+    ],
+    "returnCalendarForwardButton": [
+      "//button[@data-testid='enuygun-homepage-flight-returnDate-month-forward-button']"
+    ],
+    "anyCalendarMonth": [
+      "//div[starts-with(@id,'calendar-month-')]"
+    ],
+    "calendarDateButton": [
+      ".//button[@title='%s']"
+    ]
+  },
+  "flightResults": {
+    "flightListBody": [
+      "//div[@class='flight-list-body']"
+    ],
+    "flightSummary": [
+      ".//div[@class='flight-summary']"
+    ],
+    "firstFlightSummary": [
+      "(//div[@class='flight-summary'])[1]"
+    ],
+    "flightSummaryInfos": [
+      ".//div[@class='flight-summary-infos']"
+    ],
+    "searchResultBody": [
+      "//div[@class='search-result-body']"
+    ],
+    "departureTime": [
+      ".//div[@class='flight-departure-time' and @data-testid='departureTime']"
+    ],
+    "arrivalTime": [
+      ".//div[@class='flight-arrival-time' and @data-testid='arrivalTime']"
+    ],
+    "arrivalTimeAlternative1": [
+      ".//div[@class='flight-arrival-time']"
+    ],
+    "arrivalTimeAlternative2": [
+      ".//div[contains(@class,'arrival-time')]"
+    ],
+    "arrivalTimeAlternative3": [
+      ".//div[@data-testid='arrivalTime']"
+    ],
+    "airlineName": [
+      ".//div[@class='summary-airline']"
+    ],
+    "flightPrice": [
+      ".//div[@class='summary-average-price' and @data-testid='flightInfoPrice']"
+    ],
+    "flightInfoPrice": [
+      "//div[@data-testid='flightInfoPrice']"
+    ],
+    "flightDuration": [
+      ".//div[@class='flight-duration']"
+    ],
+    "flightDurationAlternative1": [
+      ".//div[contains(@class,'duration')]"
+    ],
+    "flightDurationAlternative2": [
+      ".//div[@data-testid='duration']"
+    ],
+    "flightDurationAlternative3": [
+      ".//span[contains(@class,'duration')]"
+    ],
+    "summaryTime": [
+      ".//div[@class='summary-time']"
+    ],
+    "airportSummarySteps": [
+      "//div[@data-testid='airportSummarySteps']"
+    ],
+    "airportSummary": [
+      ".//div[@data-testid='airportSummarySteps']"
+    ],
+    "itemAirport": [
+      ".//span[@class='itemAirport']"
+    ],
+    "connectionIndicators": [
+      ".//*[contains(text(),'Aktarma') or contains(text(),'Transfer') or contains(text(),'Connection')]"
+    ]
+  },
+  "filters": {
+    "departureTimeFilterHeader": [
+      "//div[@class='ctx-filter-departure-return-time card-header']"
+    ],
+    "departureTimeFilterSliderContainer": [
+      "//div[@class='search__filter_departure']"
+    ],
+    "sliderRail": [
+      ".//div[contains(@class,'rc-slider-rail')]"
+    ],
+    "sliderHandleStart": [
+      ".//div[@class='rc-slider-handle rc-slider-handle-1']"
+    ],
+    "sliderHandleEnd": [
+      ".//div[@class='rc-slider-handle rc-slider-handle-2']"
+    ],
+    "filterSliderDetail": [
+      "//div[@class='filter-slider-detail']"
+    ],
+    "filterSliderContent": [
+      ".//div[contains(@class,'filter-slider-content')]"
+    ],
+    "flightUpIcon": [
+      "//i[@class='ei-flight-up']"
+    ],
+    "turkishAirlinesFilter": [
+      "//span[text()='Türk Hava Yolları']"
+    ]
+  },
+  "packages": {
+    "packageElement": [
+      "//div[@data-testid='%s']"
+    ],
+    "packagePrice": [
+      "//div[@data-testid='%s']//span[@class='money-int']"
+    ],
+    "packageDecimalPrice": [
+      "//div[@data-testid='%s']//span[@class='money-decimal']"
+    ],
+    "selectButton": [
+      "//button[@data-testid='providerSelectBtn']//div[@class='btn-wrapper']"
+    ],
+    "packageTestIdBASIC": [
+      "departureProviderPackageItemBASIC"
+    ],
+    "packageTestIdFLEX": [
+      "departureProviderPackageItemFLEX"
+    ],
+    "packageTestIdPREMIUM": [
+      "departureProviderPackageItemPREMIUM"
+    ],
+    "packageTestIdBUSINESS": [
+      "departureProviderPackageItemBUSINESS"
+    ]
+  },
+  "luggage": {
+    "luggageDropdown": [
+      "//div[@class='col-md-5 luggage-list__item-select']"
+    ],
+    "noLuggageOption": [
+      "//div[@class='col-md-5 luggage-list__item-select']//div[@data-price='0']"
+    ],
+    "luggageOptionByWeight": [
+      "//div[@class='col-md-5 luggage-list__item-select']//div[@data-weight='%d']"
+    ]
+  },
+  "support": {
+    "supportDropdown": [
+      "//div[@class='tapas-select']"
+    ],
+    "standardSupportOption": [
+      "//div[@class='standart-select']"
+    ],
+    "prioritySupportOption": [
+      "//div[@class='tapas-select' and @data-price and @data-price!='0']"
+    ],
+    "allTapasSelectElements": [
+      "//div[@class='tapas-select']"
+    ]
+  },
+  "insurance": {
+    "ticketInsuranceYes": [
+      "//div[@class='insurance-item' and contains(., 'Bilet') and .//div[@data-price and @data-price!='0']]"
+    ],
+    "ticketInsuranceNo": [
+      "//div[@class='insurance-item' and contains(., 'Bilet') and .//div[@data-price='0']]"
+    ],
+    "travelHealthRefundPriorityYes": [
+      "//div[@class='insurance-item' and contains(., 'Sağlık') and .//div[@data-price and @data-price!='0']]"
+    ],
+    "travelHealthRefundPriorityNo": [
+      "//div[@class='insurance-item' and contains(., 'Sağlık') and .//div[@data-price='0']]"
+    ],
+    "priorityRefundGuaranteeYes": [
+      "//div[@class='insurance-item' and contains(., 'İade') and .//div[@data-price and @data-price!='0']]"
+    ],
+    "priorityRefundGuaranteeNo": [
+      "//div[@class='insurance-item' and contains(., 'İade') and .//div[@data-price='0']]"
+    ]
+  },
+  "payment": {
+    "ticketInsuranceYesLabel": [
+      "//label[@data-testid='assurance-0-label']"
+    ],
+    "ticketInsuranceNoLabel": [
+      "//label[@data-testid='assurance-1-label']"
+    ],
+    "travelHealthRefundPriorityYesLabel": [
+      "//label[@data-testid='travel_health_guarantee-0-label']"
+    ],
+    "travelHealthRefundPriorityNoLabel": [
+      "//label[@data-testid='travel_health_guarantee-1-label']"
+    ],
+    "priorityRefundGuaranteeYesLabel": [
+      "//label[@data-testid='refund_priority_guarantee-0-label']"
+    ],
+    "priorityRefundGuaranteeNoLabel": [
+      "//label[@data-testid='refund_priority_guarantee-1-label']"
+    ]
+  }
+}

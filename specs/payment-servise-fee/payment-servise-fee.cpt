@@ -1,0 +1,21 @@
+
+# Choose a <packageType> flight package
+* Select <packageType> package from first flight and save price
+
+# Select <luggageWeight> kg additional luggage
+* Select additional luggage with <luggageWeight> kg
+
+# Select <supportType> support level
+* Select support level <supportType>
+
+# Ticket insurance selection <insuranceChoice>
+* Select ticket insurance <insuranceChoice>
+
+# Travel health refund selection <choice>
+* Select travel health refund priority <choice>
+
+# Priority return guarantee selection <choice>
+* Select priority refund guarantee <choice>
+
+# Consistency of purchased services with the total price
+* Verify total price matches flight info price

@@ -1,0 +1,12 @@
+
+# Create a record named <petName> in the <categoryName> category with the status <status>, photo <photoUrls>, and tags <tags>
+* Create a pet named <petName> with category <categoryName>, status <status>, photoUrls <photoUrls> and tags <tags>
+
+# <petId> idli animal information
+* Get pet with id <petId>
+
+# <petId> update the <newName> and <newStatus> of the animal
+* Update pet with id <petId> name to <newName> and status to <newStatus>
+
+# Delete the animal record with <petId> IDs
+* Delete pet with id <petId>
